@@ -60,7 +60,7 @@ out_dir_Burst = 'YourOutputDirectory\'  %include the '\' at the end, this will b
 % If your score files follow a different format, you can either 1) reformat your files or 2) update the code
 
 data_dir = 'YourPath\EDF Folder\'; %location of your edf file
-recording = 'YourScoreFilename'; %do NOT include the .edf (the code assumes this is .edf later)
+recording = 'YourEDFFilename'; %do NOT include the .edf (the code assumes this is .edf later)
 
 score_dir = 'YourPath\Score Folder\'; %location of your score file
 score_file = 'YourScoreFilename'; %do NOT include the .txt (the code assumes this is .txt later)
