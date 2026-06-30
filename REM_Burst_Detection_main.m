@@ -1,4 +1,7 @@
 %% Mednick Lab, UCI REM Burst Code
+% This open source code was developed in Dr. Sara Mednick's Sleep and Cognition Lab at UCI.
+% If publishing work using this code, please cite: Shuster et al., 2024: Novel electrophysiological signatures of learning and forgetting in human rapid eye movement sleep
+
 % This code runs the REM burst detection pipeline for theta and alpha bursts
     % If you just want to run alpha (or just theta), you can easily remove the non-desired band from BurstDetection_2022b.m 
 % Needed inputs: EEG file as .edf and score file
